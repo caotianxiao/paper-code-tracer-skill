@@ -127,8 +127,8 @@ cp -r paper-code-tracer ~/.claude/skills/
 ### 方式二：从 GitHub 克隆
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone <my-repo-url>
+cd <my-repo-name>
 ```
 
 然后将 `paper-code-tracer` 目录复制到对应 Agent 支持的 skills 目录中。
