@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Code Tracer"
+  short_description: "Trace paper methods into source code"
+  default_prompt: "Use $paper-code-tracer to map a paper method to its implementation in a code repository."
